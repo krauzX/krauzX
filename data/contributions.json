@@ -1,50 +1,13 @@
 {
  "user": "krauzX",
  "source": "https://github.com/krauzX",
- "fetched_at": "2026-12-05T06:47:35+00:00",
+ "fetched_at": "2026-12-06T06:35:10+00:00",
  "columns": 53,
  "rows": 7,
- "total": 1613,
- "total_level": 275,
+ "total": 1607,
+ "total_level": 274,
  "max_level": 4,
  "grid": [
-  [
-   {
-    "date": "2025-11-30",
-    "level": 0,
-    "count": null
-   },
-   {
-    "date": "2025-12-01",
-    "level": 0,
-    "count": null
-   },
-   {
-    "date": "2025-12-02",
-    "level": 0,
-    "count": null
-   },
-   {
-    "date": "2025-12-03",
-    "level": 0,
-    "count": null
-   },
-   {
-    "date": "2025-12-04",
-    "level": 0,
-    "count": null
-   },
-   {
-    "date": "2025-12-05",
-    "level": 1,
-    "count": 1
-   },
-   {
-    "date": "2025-12-06",
-    "level": 1,
-    "count": 4
-   }
-  ],
   [
    {
     "date": "2025-12-07",
@@ -1645,7 +1608,7 @@
    {
     "date": "2026-10-05",
     "level": 1,
-    "count": 8
+    "count": 7
    },
    {
     "date": "2026-10-06",
@@ -1744,7 +1707,7 @@
    {
     "date": "2026-10-24",
     "level": 1,
-    "count": 17
+    "count": 16
    }
   ],
   [
@@ -1968,6 +1931,19 @@
     "level": 1,
     "count": 1
    }
+  ],
+  [
+   {
+    "date": "2026-12-06",
+    "level": 1,
+    "count": 1
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ]
 }
