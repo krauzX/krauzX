@@ -1,11 +1,11 @@
 {
  "user": "krauzX",
  "source": "https://github.com/krauzX",
- "fetched_at": "2027-01-01T05:55:55+00:00",
+ "fetched_at": "2027-01-02T05:25:43+00:00",
  "columns": 53,
  "rows": 7,
- "total": 1670,
- "total_level": 292,
+ "total": 1677,
+ "total_level": 294,
  "max_level": 4,
  "grid": [
   [
@@ -1960,10 +1960,14 @@
    },
    {
     "date": "2027-01-01",
-    "level": 0,
-    "count": null
+    "level": 1,
+    "count": 3
    },
-   null
+   {
+    "date": "2027-01-02",
+    "level": 1,
+    "count": 4
+   }
   ]
  ]
 }
